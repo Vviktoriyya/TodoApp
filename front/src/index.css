@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --color-brand: #f7b733;
+  --color-accent: #fc4a1a;
+  --font-family-sans: 'Roboto', sans-serif;
+  --font-size-base: 1rem;
+  --spacing-4: 1rem;
+}
+
+body {
+  background-color: #232323;
+  font-family: 'Luckiest Guy', cursive;
+  letter-spacing: 0.1em;
+
+}
+
+
+/* Ховаємо скрол у всіх браузерах */
+.hide-scrollbar {
+  scrollbar-width: none; /* Firefox */
+  -ms-overflow-style: none; /* IE 10+ */
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
+}
+
