@@ -14,6 +14,13 @@ export const TodoService = {
             url: `${getTodoList()}/${id}`,
             data: { status }
         });
+    },
+    createTodo: (todo: { title: string; description?: string }) => {
+        return instance({
+            method: "POST",
+            url: getTodoList(),
+            data: todo
+        });
     }
 
 };
